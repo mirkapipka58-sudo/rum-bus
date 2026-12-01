@@ -3,8 +3,8 @@
   "_note": "Encrypted Telegram bot state. Do not edit manually. Secret: GitHub Actions STATE_SECRET.",
   "offset": 158290680,
   "bridge_since": "y0LtGmx36gwp",
-  "nonce": "cLEvfxVronzYXt7EQKg9Sg==",
-  "ciphertext": "jjJCmhi+P1TjKdJ/20RyNgvlDZSeisIeCv/2Ri7zRq1rTC0SYPah7rh9ERxI/ZXcuKFwt4tPxf6u0G0DmbMI6ddb6XmM39YHrAu0Hem00a905HP54HJ+Se6v/JJixJ/3BIqy8lkj6lmCq7KHBNUaNcEDgECwB5mwMJzgl8vBJHiQvcazV6amf9WVd98w7UYyfSmB3vA++yhC0A2Ir8DpMJdegvkyubbAWKQMYh2r3kfwFM6e+V81kHTLM9OFs9rqE9ApYfCAzg9AIkjxY/2i5A/HyZOKhGERyZ1EuOXgAngBANrAR4ezlUfqMC0n0GxLaU1tM8c0MglA+PcJqjkmcGsst8BPNp7XopOMXwRUcw+efYQEhZntmgkSUa2yKw5sjHEUYCM2zSgGIykdFCncTyZFoRk5JhTbI+hxWahp8NmUdDl7JgxYVR3C4MEqZP49y7uucXAIOrY9z/wDjtgMGKPGUoO7M4h7x0gGeX/nIh5RNOosTERPUzMcq/MpTMKuLxhrkmiDV7pfpygyPAzUQsxkNjwPBU3xrSqYbZXbRsPXGw==",
-  "tag": "Nkjp68O0cobHRfkBsGkikseBoFhRyTLscRg6SHiXSSM=",
-  "updated_at": "2026-11-30T23:45:06Z"
+  "nonce": "EJv7xWv1J/YZkaZ3NG2nzw==",
+  "ciphertext": "HSvcWkyqwqc0xGLK7QkktfFDPJ7TNxt+YBqm0XtgitAmNymqutgoCOt4OR2VDazv0qQXqGjisktPFb0qwYZ7KUeDaO0Yun1vEUf83xWKCKol026rDkvEN9t3Q3Xg8iwXmVfMuZcyvGZT688Df2l6RLo/R3DQxp1KSaIvMZ3YQB1rfuX9qmc10a2xlIif2+G1qz38snuSKDibRSq9+D3bWSWL7tOyCmkA0euhcWlVjHO1DYwRrr3FdKVwvw7laaSb0Gd4Lzof14EvE0V51Zdu0Ffv+Kml40ksWyeDiOaUdGNQ5iZtdEWIsi4Lq4Oy6B2BpYpF+qL+UP9uPmae6Z7Lizm4MAtNj0y7OUKdzizgq/ZYcMaeAu90Q7rP9n0py1cZYaLqtr8o9fiHjS1A5PhVAhMTQKyjL59cQ22HhESlocG29YQlgcpH1kI+NZctCc8CwTEix9D0+49VU9F7YxkKEOiQiDT+EqKnWEE/fDYh9vU/288yRohPjsztfHAcZ0H+sMoebnI2hI/7JyWZgNN3eVwT6sanMWm3JWEpQlRj69Hmjw==",
+  "tag": "464c2RDXDITnZmSmMj4Re2xcEhxW8eC4lLnVY7LDZbY=",
+  "updated_at": "2026-12-01T05:05:57Z"
 }
